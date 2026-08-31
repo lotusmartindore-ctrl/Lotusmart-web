@@ -1,0 +1,413 @@
+[
+  {
+    "note": "─── SPICES ─────────────────────────────────────────────────────────────"
+  },
+  {
+    "sku": "SPC-TRM-WHL-100-001",
+    "product_name": "Turmeric (Whole)",
+    "hsn": "09103000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-TRM-PWD-100-001",
+    "product_name": "Turmeric Powder",
+    "hsn": "09103000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-TRM-PWD-250-002",
+    "product_name": "Turmeric Powder 250g",
+    "hsn": "09103000",
+    "gst_pct": 5
+  },
+  { "sku": "SPC-CUM-WHL-100-001", "product_name": "Cumin Seeds", "hsn": "09093100", "gst_pct": 5 },
+  { "sku": "SPC-CUM-PWD-100-001", "product_name": "Cumin Powder", "hsn": "09093200", "gst_pct": 5 },
+  {
+    "sku": "SPC-COR-WHL-100-001",
+    "product_name": "Coriander Seeds",
+    "hsn": "09092100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-COR-PWD-100-001",
+    "product_name": "Coriander Powder",
+    "hsn": "09092200",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-BPP-WHL-050-001",
+    "product_name": "Black Pepper (Whole)",
+    "hsn": "09041100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-BPP-PWD-050-001",
+    "product_name": "Black Pepper Powder",
+    "hsn": "09041200",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-GRN-WHL-050-001",
+    "product_name": "Green Cardamom (Whole)",
+    "hsn": "09082100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-GRN-PWD-025-002",
+    "product_name": "Green Cardamom Powder",
+    "hsn": "09082200",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-BLC-WHL-050-001",
+    "product_name": "Black Cardamom",
+    "hsn": "09082100",
+    "gst_pct": 5
+  },
+  { "sku": "SPC-CLV-WHL-050-001", "product_name": "Cloves", "hsn": "0907", "gst_pct": 5 },
+  {
+    "sku": "SPC-CIN-WHL-050-001",
+    "product_name": "Cinnamon Sticks",
+    "hsn": "09061100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-CIN-PWD-100-001",
+    "product_name": "Cinnamon Powder",
+    "hsn": "09061900",
+    "gst_pct": 5
+  },
+  { "sku": "SPC-MSD-WHL-050-001", "product_name": "Mustard Seeds", "hsn": "0909", "gst_pct": 5 },
+  { "sku": "SPC-FNG-WHL-050-001", "product_name": "Fenugreek Seeds", "hsn": "0909", "gst_pct": 5 },
+  {
+    "sku": "SPC-AJW-WHL-050-001",
+    "product_name": "Ajwain (Carom Seeds)",
+    "hsn": "0909",
+    "gst_pct": 5
+  },
+  { "sku": "SPC-STR-WHL-025-001", "product_name": "Star Anise", "hsn": "0909", "gst_pct": 5 },
+  {
+    "sku": "SPC-DCP-PWD-050-001",
+    "product_name": "Dried Red Chilli Powder",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-AMC-PWD-100-001",
+    "product_name": "Amchur (Dry Mango Powder)",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SPC-ASF-WHL-025-001",
+    "product_name": "Asafoetida (Hing)",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+
+  {
+    "note": "─── BLENDS & MASALA ────────────────────────────────────────────────────"
+  },
+  { "sku": "BLD-GRM-PWD-100-001", "product_name": "Garam Masala", "hsn": "09109100", "gst_pct": 5 },
+  { "sku": "BLD-CHT-PWD-100-001", "product_name": "Chaat Masala", "hsn": "09109100", "gst_pct": 5 },
+  {
+    "sku": "BLD-CHK-PWD-100-001",
+    "product_name": "Chicken Masala",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  { "sku": "BLD-RJM-PWD-100-001", "product_name": "Rajma Masala", "hsn": "09109100", "gst_pct": 5 },
+  {
+    "sku": "BLD-SAM-PWD-100-001",
+    "product_name": "Sambar Masala",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "BLD-PVB-PWD-100-001",
+    "product_name": "Pav Bhaji Masala",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "BLD-KIT-PWD-100-001",
+    "product_name": "Kitchen King Masala",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  { "sku": "BLD-CHL-PWD-100-001", "product_name": "Chole Masala", "hsn": "09109100", "gst_pct": 5 },
+
+  {
+    "note": "─── DRY FRUITS ─────────────────────────────────────────────────────────"
+  },
+  {
+    "sku": "DRF-ALM-RAW-250-001",
+    "product_name": "Almonds (Shelled)",
+    "hsn": "08021200",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DRF-ALM-RAW-500-002",
+    "product_name": "Almonds (Shelled) 500g",
+    "hsn": "08021200",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DRF-CSH-RAW-250-001",
+    "product_name": "Cashews W240 (Shelled)",
+    "hsn": "08013200",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DRF-CSH-RAW-500-002",
+    "product_name": "Cashews W240 (Shelled) 500g",
+    "hsn": "08013200",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DRF-WLN-RAW-250-001",
+    "product_name": "Walnuts Kernels (Shelled)",
+    "hsn": "08023200",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DRF-PST-RAW-250-001",
+    "product_name": "Pistachios (Shelled)",
+    "hsn": "08024300",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DRF-RSN-RAW-250-001",
+    "product_name": "Raisins (Kishmish)",
+    "hsn": "08062000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DRF-DTS-RAW-250-001",
+    "product_name": "Dates (Medjool) 250g",
+    "hsn": "08041000",
+    "gst_pct": 0
+  },
+  {
+    "sku": "DRF-DTS-RAW-500-002",
+    "product_name": "Dates (Medjool) 500g",
+    "hsn": "08041000",
+    "gst_pct": 0
+  },
+  {
+    "sku": "DRF-FIG-RAW-250-001",
+    "product_name": "Dried Figs (Anjeer)",
+    "hsn": "08042000",
+    "gst_pct": 0
+  },
+  {
+    "sku": "DRF-APR-RAW-250-001",
+    "product_name": "Dried Apricots",
+    "hsn": "08131000",
+    "gst_pct": 5
+  },
+  { "sku": "DRF-PRN-RAW-250-001", "product_name": "Prunes", "hsn": "08132000", "gst_pct": 5 },
+  {
+    "sku": "DRF-PNT-RST-100-001",
+    "product_name": "Peanuts Roasted Salted",
+    "hsn": "20081900",
+    "gst_pct": 12
+  },
+  { "sku": "DRF-HZL-RAW-100-001", "product_name": "Hazelnuts", "hsn": "0802", "gst_pct": 5 },
+  {
+    "sku": "DRF-MCR-RAW-100-001",
+    "product_name": "Macadamia Nuts (Shelled)",
+    "hsn": "08026100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DRF-PNS-RAW-100-001",
+    "product_name": "Pine Nuts (Chilgoza)",
+    "hsn": "0802",
+    "gst_pct": 5
+  },
+
+  {
+    "note": "─── DAL & PULSES ───────────────────────────────────────────────────────"
+  },
+  {
+    "sku": "DAL-TDL-WHL-500-001",
+    "product_name": "Toor Dal (Arhar) 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-TDL-WHL-1KG-002",
+    "product_name": "Toor Dal (Arhar) 1kg",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  { "sku": "DAL-CDL-WHL-500-001", "product_name": "Chana Dal 500g", "hsn": "0713", "gst_pct": 5 },
+  {
+    "sku": "DAL-MDL-WHL-500-001",
+    "product_name": "Moong Dal Yellow Split 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-MDL-WHL-1KG-002",
+    "product_name": "Moong Dal Yellow Split 1kg",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-UDL-WHL-500-001",
+    "product_name": "Urad Dal Black 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-UDL-SPL-500-002",
+    "product_name": "Urad Dal White Split 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-MSR-WHL-500-001",
+    "product_name": "Masoor Dal Red Lentil 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-RJM-WHL-500-001",
+    "product_name": "Rajma Kidney Beans 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-CHN-WHL-500-001",
+    "product_name": "Kala Chana Black Chickpeas 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-CHN-WHL-500-002",
+    "product_name": "Kabuli Chana White Chickpeas 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  { "sku": "DAL-MTH-WHL-500-001", "product_name": "Moth Dal 500g", "hsn": "0713", "gst_pct": 5 },
+  {
+    "sku": "DAL-LBY-WHL-500-001",
+    "product_name": "Lobiya Black Eye Beans 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "DAL-VAL-WHL-500-001",
+    "product_name": "Val Dal Field Beans 500g",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+
+  {
+    "note": "─── GIFTING — Spice Boxes ──────────────────────────────────────────────"
+  },
+  {
+    "sku": "GFT-SPC-CMB-STD-001",
+    "product_name": "Essential Spices Gift Box (6 spices)",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "GFT-SPC-CMB-PRM-002",
+    "product_name": "Premium Whole Spice Hamper (8 spices)",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "GFT-BLD-CMB-STD-001",
+    "product_name": "Home Kitchen Masala Box (5 blends)",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+
+  {
+    "note": "─── GIFTING — Dry Fruit Boxes ──────────────────────────────────────────"
+  },
+  {
+    "sku": "GFT-DRF-CMB-STD-001",
+    "product_name": "Classic Dry Fruit Box (4 items)",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "GFT-DRF-CMB-PRM-002",
+    "product_name": "Royal Dry Fruit Hamper (7 items)",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "GFT-DRF-CMB-LUX-003",
+    "product_name": "Luxury Exotic Nut Box (5 items)",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+
+  {
+    "note": "─── GIFTING — Dal & Mixed Hampers ──────────────────────────────────────"
+  },
+  {
+    "sku": "GFT-DAL-CMB-STD-001",
+    "product_name": "Festive Dal Sampler Box (5 dals)",
+    "hsn": "0713",
+    "gst_pct": 5
+  },
+  {
+    "sku": "GFT-MIX-CMB-STD-001",
+    "product_name": "Pantry Starter Gift Set (Dal + Spice)",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "GFT-MIX-CMB-PRM-002",
+    "product_name": "Gourmet Kitchen Hamper (Dal + Spice + Dry Fruit)",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "GFT-MIX-CMB-LUX-003",
+    "product_name": "Grand Festive Hamper (All Categories)",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+
+  {
+    "note": "─── GIFTING — Seasonal & Festive ───────────────────────────────────────"
+  },
+  {
+    "sku": "SEA-DIW-GFT-STD-001",
+    "product_name": "Diwali Dry Fruit & Spice Box",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SEA-DIW-GFT-PRM-002",
+    "product_name": "Diwali Royal Hamper (Premium)",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SEA-EID-GFT-STD-001",
+    "product_name": "Eid Dry Fruit Gift Box",
+    "hsn": "08135000",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SEA-HOL-GFT-STD-001",
+    "product_name": "Holi Colour Spice Hamper",
+    "hsn": "09109100",
+    "gst_pct": 5
+  },
+  {
+    "sku": "SEA-NEW-GFT-STD-001",
+    "product_name": "New Year Pantry Gift Set",
+    "hsn": "08135000",
+    "gst_pct": 5
+  }
+]
