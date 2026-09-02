@@ -171,17 +171,18 @@ export async function middleware(request: NextRequest) {
     }
   }
 
-  // On the admin subdomain, alias the two clean entry points ("/" and
-  // "/login") to the underlying /admin/dashboard and /admin-login pages.
-  // Deep links keep using /admin/* (e.g. admin.lotusmart.in/admin/orders),
-  // which already works unchanged.
+  // On the admin subdomain, alias the clean entry points ("/", "/dashboard"
+  // and "/login") to the underlying /admin/dashboard and /admin-login pages.
+  // "/dashboard" matters because the post-login redirect (admin-login page)
+  // pushes to it directly, not to "/". Deep links keep using /admin/* (e.g.
+  // admin.lotusmart.in/admin/orders), which already works unchanged.
   let canonicalPathname = pathname;
   let needsRewrite = false;
   if (onAdminHost) {
     if (pathname === "/login") {
       canonicalPathname = "/admin-login";
       needsRewrite = true;
-    } else if (pathname === "/") {
+    } else if (pathname === "/" || pathname === "/dashboard") {
       canonicalPathname = "/admin/dashboard";
       needsRewrite = true;
     }
@@ -267,8 +268,9 @@ export const config = {
     "/admin-login",
     "/login",
     "/register",
-    // Admin subdomain clean entry points ("/" -> dashboard, handled only
-    // when the request host is admin.lotusmart.in)
+    // Admin subdomain clean entry points ("/" and "/dashboard" -> dashboard,
+    // handled only when the request host is admin.lotusmart.in)
     "/",
+    "/dashboard",
   ],
 };
