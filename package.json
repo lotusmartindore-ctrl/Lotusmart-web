@@ -10,7 +10,9 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "type-check": "tsc --noEmit",
-    "prepare": "husky"
+    "prepare": "husky",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
@@ -25,9 +27,8 @@
     "@auth/mongodb-adapter": "^3.11.1",
     "@ffmpeg/ffmpeg": "^0.12.15",
     "@ffmpeg/util": "^0.12.2",
+    "@opennextjs/cloudflare": "^1.21.2",
     "@tailwindcss/typography": "^0.5.19",
-    "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
     "axios": "^1.13.6",
     "bcryptjs": "^3.0.3",
     "browser-image-compression": "^2.0.2",
@@ -78,6 +79,7 @@
     "prettier-plugin-tailwindcss": "^0.7.2",
     "tailwindcss": "4.2.2",
     "tsx": "^4.22.0",
-    "typescript": "5.7.3"
+    "typescript": "5.7.3",
+    "wrangler": "^4.177.0"
   }
 }
